@@ -42,3 +42,10 @@ print(dict2.get("princee"))
 
 
 #function use
+dict2.update({"age":25})
+print(dict2)
+
+delete = dict2.pop("age")
+print(delete)
+
+del dict2["pranshu"]
