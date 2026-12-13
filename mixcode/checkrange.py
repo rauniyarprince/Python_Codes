@@ -10,11 +10,17 @@
 #   print("bound of range")
 
 
-n = 200
-for i in range(1,100):
-  if n == i :
-    print("given no exist in range")
-    break
-  else :
-    print("bound of range ")
-    break
+# n = 200
+# for i in range(1,100):
+#   if n == i :
+#     print("given no exist in range")
+#     break
+#   else :
+#     print("bound of range ")
+#     break
+
+n = 1200
+if n >= 1 and n <=100:
+  print("the number exist in range:")
+else:
+  print("bound of range")
