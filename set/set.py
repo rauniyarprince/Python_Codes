@@ -15,6 +15,6 @@ print("difference:" ,difference)
 
 #Symmetric difference is an operation that returns all elements that are present in either of the two sets but not in both sets. It removes common elements.
 # It returns the elements that are present in either set but not in both sets.
-# It removes the common elements.
+
 symmetricdifference = set.symmetric_difference(set2)
 print("sdiffernce:", symmetricdifference)
