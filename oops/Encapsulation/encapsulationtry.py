@@ -9,6 +9,7 @@ class student:
 s = student()
 s.details("prince",35)
 s.show()
-print(s.__name) # can not be accessed direct becuse it is private behaviour 
+print(s.__name) 
+# can not be accessed direct becuse it is private behaviour 
 
 
