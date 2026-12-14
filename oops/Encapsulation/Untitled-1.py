@@ -2,6 +2,7 @@ class Bank:
   def __init__(self,balance):
     self.__balance = balance
 
+
   def deposit(self,amount):
     self.__balance +=amount
     print("deposited: ",amount)
