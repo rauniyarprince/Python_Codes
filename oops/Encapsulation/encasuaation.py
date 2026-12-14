@@ -16,4 +16,4 @@ s.showbalance()
 s.deposite(1000)
 s.showbalance()
 print(s.bankname)
-# print(s.__amount)
+# print(s.__amo
