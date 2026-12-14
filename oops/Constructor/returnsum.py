@@ -6,3 +6,6 @@ class operation:
   def sum(self):
     result = self.__value1+self.__value2
     print(result)
+
+o = operation(25,20)
+
