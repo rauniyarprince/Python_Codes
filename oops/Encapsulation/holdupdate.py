@@ -12,5 +12,6 @@ class wrapper:
 
 w = wrapper(50)
 w.showvalue()
-
+w.updatevalue(200)
+w.showvalue()
 
