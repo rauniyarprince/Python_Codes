@@ -8,4 +8,4 @@ class operation:
     print(result)
 
 o = operation(25,20)
-
+o.sum()
