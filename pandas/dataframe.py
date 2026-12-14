@@ -5,3 +5,5 @@ dict = {
   "duration":[3,2,3]
 
 }
+data = pd.DataFrame(dict)
+print(data)
