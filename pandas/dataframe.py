@@ -7,3 +7,4 @@ dict = {
 }
 data = pd.DataFrame(dict)
 print(data)
+
