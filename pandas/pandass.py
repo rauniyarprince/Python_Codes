@@ -5,3 +5,4 @@ print(s)
 
 d = {"one":1,"two":2,"three":3}
 df = pd.DataFrame(d)
+print(df)
